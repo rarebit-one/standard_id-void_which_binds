@@ -24,5 +24,5 @@ group :development, :test do
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
   gem "bundler-audit", require: false
-  gem "simplecov", "~> 0.22", require: false
+  gem "simplecov", ">= 1.3.3", require: false
 end
